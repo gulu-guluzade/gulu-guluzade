@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Gulu  
+### Hi there 👋, I'm Qulu  
 
 💻 **Aspiring Front-End Developer**  
 🌱 Currently learning **React & JavaScript**  
