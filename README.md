@@ -15,6 +15,16 @@
 
 ---
 
+### 🥋 Codewars
+
+⚔ Solving algorithmic challenges & improving problem-solving skills  
+
+[![Codewars Badge](https://www.codewars.com/users/Qulu%20Quluzad%C9%99/badges/large)](https://www.codewars.com/users/Qulu%20Quluzad%C9%99)
+
+🔗 https://www.codewars.com/users/Qulu%20Quluzad%C9%99
+
+---
+
 ### 🚀 Projects & Learning
 
 - Building responsive web apps  
