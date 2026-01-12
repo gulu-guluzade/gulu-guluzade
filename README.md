@@ -25,7 +25,6 @@
 
 ### 📩 Contact Me  
 📧 **Email:** mr.guluzade.official@gmail.com  
-🔗 **LinkedIn:** linkedin.com/in/gulu-guluzade
 
 ---
 
